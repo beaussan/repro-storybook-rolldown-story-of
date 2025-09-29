@@ -1,0 +1,44 @@
+{
+  "name": "repro-storybook-rolldown-story-of",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "storybook": "storybook dev -p 6006",
+    "build-storybook": "storybook build",
+    "serve-storybook": "http-server storybook-static -o",
+    "repro": "rm -rf node_modules/.cache && pnpm build-storybook && pnpm serve-storybook"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.15.1",
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.0.4",
+    "http-server": "^14.1.1",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "vite": "^7.1.7"
+  },
+  "resolutions": {
+    "rolldown": "https://pkg.pr.new/rolldown@6335",
+    "vite": "npm:rolldown-vite@7.1.12"
+  },
+  "type": "module",
+  "devDependencies": {
+    "@chromatic-com/storybook": "^4.1.1",
+    "@storybook/addon-a11y": "^9.1.8",
+    "@storybook/addon-docs": "^9.1.8",
+    "@storybook/addon-onboarding": "^9.1.8",
+    "@storybook/addon-vitest": "^9.1.8",
+    "@storybook/react-vite": "^9.1.8",
+    "@types/react": "^19.1.15",
+    "@types/react-dom": "^19.1.9",
+    "@vitest/browser": "^3.2.4",
+    "@vitest/coverage-v8": "^3.2.4",
+    "playwright": "^1.55.1",
+    "prop-types": "^15.8.1",
+    "storybook": "^9.1.8",
+    "vitest": "^3.2.4"
+  }
+}
